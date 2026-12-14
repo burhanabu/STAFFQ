@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Office Helper</string>
+    <string name="accessibility_desc">Office Helper ko admin ke bheje hue tap/click perform karne deta hai, sirf tab jab remote session chalu ho.</string>
+</resources>
